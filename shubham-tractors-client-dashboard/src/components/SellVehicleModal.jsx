@@ -32,7 +32,7 @@ const SellVehicleModal = ({ vehicle, onClose, onVehicleSold }) => {
     const fetchCustomers = async () => {
       try {
         const { data } = await axios.get(
-          "http://localhost:8080/api/customer/getAllCustomers"
+          "https://shubham-tractors.onrender.com/api/customer/getAllCustomers"
         );
         setCustomers(data.customers || []);
         setFilteredCustomers(data.customers || []);
@@ -79,7 +79,7 @@ const SellVehicleModal = ({ vehicle, onClose, onVehicleSold }) => {
 
     try {
       const { data } = await axios.post(
-        "http://localhost:8080/api/customer/createNewCustomer",
+        "https://shubham-tractors.onrender.com/api/customer/createNewCustomer",
         newCustomer
       );
       setCustomers([...customers, data.customer]);
@@ -114,7 +114,7 @@ const SellVehicleModal = ({ vehicle, onClose, onVehicleSold }) => {
       };
 
       await axios.post(
-        "http://localhost:8080/api/vehicle/sellVehicle",
+        "https://shubham-tractors.onrender.com/api/vehicle/sellVehicle",
         payload
       );
       alert("Vehicle sold successfully!");

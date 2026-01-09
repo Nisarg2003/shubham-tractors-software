@@ -32,7 +32,10 @@ const Register = () => {
     }
 
     try {
-      await axios.post("http://localhost:8080/api/user/register", formData);
+      await axios.post(
+        "https://shubham-tractors.onrender.com/api/user/register",
+        formData
+      );
 
       alert("Registration Successful!");
       navigate("/login");

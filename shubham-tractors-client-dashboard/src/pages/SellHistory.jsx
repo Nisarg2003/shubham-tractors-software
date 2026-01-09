@@ -16,7 +16,7 @@ const SellHistory = () => {
   const fetchUsers = async () => {
     try {
       const { data } = await axios.get(
-        "http://localhost:8080/api/user/getAllUsers"
+        "https://shubham-tractors.onrender.com/api/user/getAllUsers"
       );
       setUsers(data.users || []);
     } catch (err) {
@@ -29,7 +29,7 @@ const SellHistory = () => {
     try {
       setLoading(true);
       const { data } = await axios.post(
-        "http://localhost:8080/api/vehicle/getAllSoldVehicles",
+        "https://shubham-tractors.onrender.com/api/vehicle/getAllSoldVehicles",
         {
           soldBy: filterSoldBy || "", // optional filter
         }

@@ -27,7 +27,7 @@ const AddPaymentModal = ({ vehicle, onClose, onUpdated }) => {
     e.preventDefault();
     try {
       await axios.put(
-        `http://localhost:8080/api/vehicle/addPurchasePayments/${vehicle._id}`,
+        `https://shubham-tractors.onrender.com/api/vehicle/addPurchasePayments/${vehicle._id}`,
         { newPayment: payments }
       );
       alert("Payment details added successfully!");

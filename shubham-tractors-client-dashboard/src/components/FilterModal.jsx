@@ -14,7 +14,7 @@ const FilterModal = ({ onClose, onFilterApplied, fetchAll }) => {
   const fetchUsers = async () => {
     try {
       const { data } = await axios.get(
-        "http://localhost:8080/api/user/getAllUsers"
+        "https://shubham-tractors.onrender.com/api/user/getAllUsers"
       );
       setUsers(data.users || []);
     } catch (err) {
@@ -31,7 +31,7 @@ const FilterModal = ({ onClose, onFilterApplied, fetchAll }) => {
     try {
       setLoading(true);
       const { data } = await axios.post(
-        "http://localhost:8080/api/vehicle/getFilteredVehicles",
+        "https://shubham-tractors.onrender.com/api/vehicle/getFilteredVehicles",
         filters
       );
       onFilterApplied(data.vehicles || []);

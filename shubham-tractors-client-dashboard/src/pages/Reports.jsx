@@ -21,7 +21,7 @@ const Reports = () => {
     setLoading(true);
     try {
       const { data } = await axios.post(
-        "http://localhost:8080/api/vehicle/generateReport",
+        "https://shubham-tractors.onrender.com/api/vehicle/generateReport",
         { startDate, endDate, filterBy, reportType }
       );
       setReportData(data.report || []);
@@ -36,7 +36,7 @@ const Reports = () => {
   const handleDownloadPDF = async () => {
     try {
       const res = await axios.post(
-        "http://localhost:8080/api/vehicle/downloadReportPDF",
+        "https://shubham-tractors.onrender.com/api/vehicle/downloadReportPDF",
         { report: reportData, reportType },
         { responseType: "blob" }
       );

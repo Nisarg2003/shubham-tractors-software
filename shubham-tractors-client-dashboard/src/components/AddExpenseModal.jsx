@@ -28,7 +28,7 @@ const AddExpenseModal = ({ vehicle, onClose, onUpdated }) => {
     e.preventDefault();
     try {
       await axios.put(
-        `http://localhost:8080/api/vehicle/addExpenseToVehicle/${vehicle._id}`,
+        `https://shubham-tractors.onrender.com/api/vehicle/addExpenseToVehicle/${vehicle._id}`,
         { newExpense: expenses }
       );
       alert("Expense details added successfully!");

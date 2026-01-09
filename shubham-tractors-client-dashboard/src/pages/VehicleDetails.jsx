@@ -11,7 +11,7 @@ const VehicleDetails = () => {
   const fetchVehicle = async () => {
     try {
       const { data } = await axios.get(
-        `http://localhost:8080/api/vehicle/getVehicleById/${id}`
+        `https://shubham-tractors.onrender.com/api/vehicle/getVehicleById/${id}`
       );
       setVehicle(data.vehicle);
     } catch (err) {

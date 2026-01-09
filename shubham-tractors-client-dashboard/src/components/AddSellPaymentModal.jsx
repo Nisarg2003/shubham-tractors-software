@@ -29,7 +29,7 @@ const AddSellPaymentModal = ({ vehicle, onClose, onUpdated }) => {
 
     try {
       await axios.put(
-        `http://localhost:8080/api/vehicle/addSellPayments/${vehicle._id}`,
+        `https://shubham-tractors.onrender.com/api/vehicle/addSellPayments/${vehicle._id}`,
         { sellPayments: payments }
       );
       alert("Sell payment details added successfully!");

@@ -30,7 +30,7 @@ const Dashboard = () => {
     try {
       setLoading(true);
       const { data } = await axios.get(
-        "http://localhost:8080/api/vehicle/getAllVehicles"
+        "https://shubham-tractors.onrender.com/api/vehicle/getAllVehicles"
       );
       setVehicles(data.vehicles || []);
     } catch (err) {

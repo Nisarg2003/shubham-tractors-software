@@ -55,7 +55,7 @@ const AddVehicleModal = ({ isOpen, onClose, onVehicleAdded }) => {
       const fetchUsers = async () => {
         try {
           const { data } = await axios.get(
-            "http://localhost:8080/api/user/getAllUsers"
+            "https://shubham-tractors.onrender.com/api/user/getAllUsers"
           );
           setUsers(data.users || []);
         } catch (error) {
@@ -127,7 +127,7 @@ const AddVehicleModal = ({ isOpen, onClose, onVehicleAdded }) => {
 
     try {
       await axios.post(
-        "http://localhost:8080/api/vehicle/purchaseNewVehicle",
+        "https://shubham-tractors.onrender.com/api/vehicle/purchaseNewVehicle",
         payload
       );
       onVehicleAdded();
